@@ -1,0 +1,30 @@
+<div class="hero-banner">
+  <h1>{{ section.settings.heading }}</h1>
+  <img src="{{ section.settings.banner | img_url: '1600x' }}">
+</div>
+
+
+{% schema %}
+{
+  "name": "Hero Banner",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "banner",
+      "label": "Banner Image"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading Text"
+    }
+  ],
+   "presets": [
+                    {
+                    "name": "Hero Banner"
+                    }
+            ]
+
+}
+{% endschema %}
+
