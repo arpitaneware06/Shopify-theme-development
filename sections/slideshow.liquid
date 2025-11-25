@@ -1,0 +1,26 @@
+<div class="slideshow-sec">
+{% for block in section blocks%}
+<div class="slide-block">
+<p>{{block.section.slide-txt}}</p>
+</div>
+{% endfor %}
+</div>
+
+{% schema %}
+{
+    "name":"Slideshow",
+    "settings":[
+
+     {
+      "type": "text",
+      "id":"slide-txt",
+      "label":"slide-text"
+      }
+    ],
+    "presets":[
+        {
+            "name":"Slideshow";
+        }
+    ]
+}
+{% endschema %}
